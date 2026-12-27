@@ -2,7 +2,6 @@
 
 Konversi Clawbrowser API key menjadi raw proxy URL yang siap dipakai.
 
-> **Private tool** — tidak untuk dipublikasikan.
 
 ---
 
