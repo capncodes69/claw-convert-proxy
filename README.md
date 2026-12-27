@@ -9,11 +9,13 @@ Konversi Clawbrowser API key menjadi raw proxy URL yang siap dipakai.
 ## Instalasi
 
 ```bash
-ln -sf /home/fathur/Developer/Environment/Tools/scripts/claw-convert-proxy/claw-convert-proxy.py \
+ln -sf /home/fathur/Developer/Environment/Tools/scripts/claw-convert-proxy/claw-convert-proxy.sh \
        ~/.local/bin/claw-convert-proxy
 ```
 
-Tanpa dependensi eksternal — hanya Python 3.10+ (stdlib).
+Versi bash single-file (`claw-convert-proxy.sh`) — dependensi hanya `curl` + `jq`.
+
+Tanpa dependensi eksternal — versi Python 3.10+ (stdlib): `claw-convert-proxy.py`.
 
 ---
 
